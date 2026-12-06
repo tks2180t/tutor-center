@@ -19,4 +19,9 @@ class PageController extends Controller
     {
         return view('home.policy');
     }
+
+    public function about()
+    {
+        return view('home.about');
+    }  
 }
